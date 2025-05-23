@@ -11,7 +11,7 @@ When the program is starting to run, we are welcomed by the Start menu.
 The name of the game is in yellow color in font_rom8x16, other two lines are in green and red in font_prop14x16, which fulfills the requarement about different fonts. The line "Press anybutton to start" will be appearing and dissapearing for 30 seconds, and then dissapear fully.
 
 After pressing any button we are moving to the next menu.
-ВСТАВИТИ КАРТИНКУ
+![IMG_3055](https://github.com/user-attachments/assets/93871788-e711-4b0c-8433-8a4bd277353e)
 Here we can start a single game by chosing "Start Game". Or we can start a multiplayer game by scrolling the button and chosing "Multiplayer". In settings you can chose between Regular mode or Bizzare mode.
 
 ## Single game
@@ -29,5 +29,5 @@ Bizzare mode, as we hope, will make you smile. Our main caracter is Harley Quinn
 ## Multiplayer
 
 Regular mode of the multiplayer has the same rules, but now we have two players. Both of them have their score or lives. Score is not one for all, so you can compete with your friend.
-ВСТАВИТИ КАРТИНКУ
-ВСТАВИТИ КАРТИНКУ
+![IMG_3052](https://github.com/user-attachments/assets/e1a6f124-d0f4-4d2f-93eb-79e432058d18)
+![IMG_3056](https://github.com/user-attachments/assets/48991856-6d37-4306-9c71-4872c602a27d)
