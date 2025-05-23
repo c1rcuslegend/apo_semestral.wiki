@@ -78,7 +78,3 @@ In **Bizarre Mode**, things get a little crazy — and we hope it makes you smil
 ![Multiplayer Gameplay](https://github.com/user-attachments/assets/e1a6f124-d0f4-4d2f-93eb-79e432058d18)
 ![Multiplayer HUD](https://github.com/user-attachments/assets/48991856-6d37-4306-9c71-4872c602a27d)
 
----
-
-> 📝 Якщо ви мали на увазі щось конкретне під фразою "Ашч пкфььфк фтв згтсегфд ьшіефлуі", можливо, це була випадкова помилка на клавіатурі. Якщо це має сенс — уточніть, будь ласка!
-
