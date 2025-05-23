@@ -4,7 +4,7 @@
 
 _We were inspired by the game "Space Invaders", that was originally publisherd by Taito in 1978._
 
-### Start menu
+## Start menu
 
 When the program is starting to run, we are welcomed by the Start menu. 
 ![IMG_3043](https://github.com/user-attachments/assets/4c90109c-f462-47e4-a22f-e4d903bbc1fd)
