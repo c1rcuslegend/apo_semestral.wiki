@@ -36,9 +36,9 @@ In **Single Game** and **Regular Mode**, you play as an astronaut piloting a spa
 ### 👾 Game Rules:
 - Your **score** is displayed in the bottom-left corner.
 - There are **5 rows of aliens**:
-  - Rows 1 & 2: 20 points each
-  - Rows 3 & 4: 10 points each
-  - Row 5: 30 points per alien
+  - Rows 1: 20 points each
+  - Rows 2 & 3: 10 points each
+  - Row 4 & 5: 30 points per alien
 - A **special spaceship** flies above the aliens — defeating it gives **100 points**.
   - Defeated alien: **green LED**
   - Defeated spaceship: **light blue LED**
