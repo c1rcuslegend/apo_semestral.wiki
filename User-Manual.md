@@ -1,33 +1,84 @@
-# Welcome to the Space Invaders wiki!
 
-## Our team: Illia Volkov, Veronika Ihnashkina
+# Welcome to the *Space Invaders* Wiki!
 
-_We were inspired by the game "Space Invaders", that was originally publisherd by Taito in 1978._
+## 👨‍🚀 Our Team  
+**Illia Volkov**, **Veronika Ihnashkina**  
 
-## Start menu
+_We were inspired by the classic game "Space Invaders", originally published by Taito in 1978._
 
-When the program is starting to run, we are welcomed by the Start menu. 
-![IMG_3043](https://github.com/user-attachments/assets/4c90109c-f462-47e4-a22f-e4d903bbc1fd)
-The name of the game is in yellow color in font_rom8x16, other two lines are in green and red in font_prop14x16, which fulfills the requarement about different fonts. The line "Press anybutton to start" will be appearing and dissapearing for 30 seconds, and then dissapear fully.
+---
 
-After pressing any button we are moving to the next menu.
-![IMG_3055](https://github.com/user-attachments/assets/93871788-e711-4b0c-8433-8a4bd277353e)
-Here we can start a single game by chosing "Start Game". Or we can start a multiplayer game by scrolling the button and chosing "Multiplayer". In settings you can chose between Regular mode or Bizzare mode.
+## 🎮 Start Menu
 
-## Single game
+When the program launches, you're greeted by the **Start Menu**:
 
-In single game and regular mode we are playing as an austronaft in a ship and there are space invaders aka alians and our enemis. In the left bottom corner we will see our score. There are 5 rows of alians. The first and the second rows alians will give you 20 poinsts, the third and the forth will give you 10 points, and the last - fifth - will give you 30 points. There is also a space ship over the alians, that will give you 100 points. When an alian is defeated LED will be green, but if the space ship is defeated, LED will be light blue. 
-![IMG_3049](https://github.com/user-attachments/assets/a1a9a271-1bac-4e06-9e93-b315d4570823)
-![IMG_3048](https://github.com/user-attachments/assets/fa3a6cad-19d2-485c-80b2-bb89dfc42ba8)
-After beating all our enemis (the space ship does not count) we can move to the next level. The longer we survive, the deeper we into space. 
-We start with a blue sky, but with each level the sky will get darker. Our ship can use only one bullet, until it reaches the end of the screen or defeat the enemy. Enemies also uses bullets. We have three lives for the whole game. After we lose all our lives or the enemies will reach us, the game is over.
-![IMG_3050](https://github.com/user-attachments/assets/22b04049-9586-4da7-9df1-0d026cb4045e)
-Our highest score will be saved in text file score.txt.
+![Start Menu](https://github.com/user-attachments/assets/4c90109c-f462-47e4-a22f-e4d903bbc1fd)
 
-Bizzare mode, as we hope, will make you smile. Our main caracter is Harley Quinn and she has a goal: to beat all superheroes to makre it to the Leageon of Doom, that is now on the moon, thanks to the Lex Luthor. The rools are the same, exept for the fact that your enemies (or better to say your nemesis) are superheroes. In the multiplayer you will get to play as Poison Ivy too.
+- The game title is displayed in **yellow** using `font_rom8x16`.
+- The two additional lines are shown in **green** and **red**, using `font_prop14x16`, fulfilling the requirement for multiple fonts.
+- The line **"Press any button to start"** will blink for 30 seconds and then disappear completely.
 
-## Multiplayer
+After pressing any button, you proceed to the next menu:
 
-Regular mode of the multiplayer has the same rules, but now we have two players. Both of them have their score or lives. Score is not one for all, so you can compete with your friend.
-![IMG_3052](https://github.com/user-attachments/assets/e1a6f124-d0f4-4d2f-93eb-79e432058d18)
-![IMG_3056](https://github.com/user-attachments/assets/48991856-6d37-4306-9c71-4872c602a27d)
+![Menu Navigation](https://github.com/user-attachments/assets/93871788-e711-4b0c-8433-8a4bd277353e)
+
+Here, you can:
+- Start a **Single Game**
+- Choose **Multiplayer**
+- Access **Settings**, where you can pick between **Regular Mode** and **Bizarre Mode**
+
+---
+
+## 🚀 Single Game
+
+In **Single Game** and **Regular Mode**, you play as an astronaut piloting a spaceship, fighting off alien invaders.
+
+### 👾 Game Rules:
+- Your **score** is displayed in the bottom-left corner.
+- There are **5 rows of aliens**:
+  - Rows 1 & 2: 20 points each
+  - Rows 3 & 4: 10 points each
+  - Row 5: 30 points per alien
+- A **special spaceship** flies above the aliens — defeating it gives **100 points**.
+  - Defeated alien: **green LED**
+  - Defeated spaceship: **light blue LED**
+
+![Gameplay](https://github.com/user-attachments/assets/a1a9a271-1bac-4e06-9e93-b315d4570823)
+![Enemy LED](https://github.com/user-attachments/assets/fa3a6cad-19d2-485c-80b2-bb89dfc42ba8)
+
+After clearing all the aliens (excluding the spaceship), you advance to the **next level**. The further you progress, the **darker the sky** becomes, symbolizing deeper space.
+
+- Your ship can only fire **one bullet at a time**, which must either hit an enemy or leave the screen before you can shoot again.
+- Enemies also shoot back.
+- You have **three lives**. The game ends when you lose them all, or if enemies reach the bottom.
+
+![Game Over](https://github.com/user-attachments/assets/22b04049-9586-4da7-9df1-0d026cb4045e)
+
+Your **high score** is saved in the `score.txt` file.
+
+---
+
+## 🃏 Bizarre Mode
+
+In **Bizarre Mode**, things get a little crazy — and we hope it makes you smile!
+
+- The main character is **Harley Quinn**, who is battling superheroes to earn her place in the **Legion of Doom**, now based on the moon thanks to **Lex Luthor**.
+- The rules are the same, but your enemies are superheroes.
+- In multiplayer, the second player gets to play as **Poison Ivy**.
+
+---
+
+## 👥 Multiplayer
+
+**Multiplayer Mode** follows the same core rules, but with **two players**.
+
+- Each player has their **own score and lives**.
+- This adds a **competitive element**, where you can try to outscore your friend.
+
+![Multiplayer Gameplay](https://github.com/user-attachments/assets/e1a6f124-d0f4-4d2f-93eb-79e432058d18)
+![Multiplayer HUD](https://github.com/user-attachments/assets/48991856-6d37-4306-9c71-4872c602a27d)
+
+---
+
+> 📝 Якщо ви мали на увазі щось конкретне під фразою "Ашч пкфььфк фтв згтсегфд ьшіефлуі", можливо, це була випадкова помилка на клавіатурі. Якщо це має сенс — уточніть, будь ласка!
+
