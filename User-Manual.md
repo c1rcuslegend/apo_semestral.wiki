@@ -77,4 +77,4 @@ In **Bizarre Mode**, things get a little crazy — and we hope it makes you smil
 
 ![Multiplayer Gameplay](https://github.com/user-attachments/assets/e1a6f124-d0f4-4d2f-93eb-79e432058d18)
 ![Multiplayer HUD](https://github.com/user-attachments/assets/48991856-6d37-4306-9c71-4872c602a27d)
-
+![photo_2025-05-23_14-06-49](https://github.com/user-attachments/assets/6086808f-4965-47a1-8d93-ccee3a6a97c1)
